@@ -1,7 +1,9 @@
 <template>
   <v-card class="user-props-tab tab-fill-height">
     <v-card-title class="user-props-tab__title-wrapper">
-      <div class="user-props-tab__title">{{ $t('user.props.rub_props_title') }}</div>
+      <div class="user-props-tab__title">
+        {{ $t('user.props.rub_props_title') }}
+      </div>
       <div class="user-props-tab__actions">
         <add :two-fa="user.g2fa" :trader_status="trader_status" />
       </div>
